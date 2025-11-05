@@ -1,0 +1,120 @@
+/* Fondo general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a0a0f;
+  color: #fff;
+}
+
+/* Contenedor principal */
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #141418;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border-radius: 0 15px 15px 0;
+}
+
+.logo {
+  font-size: 1%;
+  color: #ffb400;
+  margin-bottom: 3px;
+  text-align: center;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #ffb400;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 55px;
+  color: #ffb400;
+  font-weight: bold;
+}
+
+.header h1 span {
+  color: #ff6600;
+}
+
+.user-icon {
+  font-size: 35px;
+  color: #ffb400;
+}
+
+/* Botones */
+.buttons {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn {
+  border: none;
+  padding: 18px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  width: 280px;
+}
+
+.btn.red {
+  background-color: #e84118;
+}
+
+.btn.red:hover {
+  background-color: #ff4d00;
+  transform: scale(1.05);
+}
+
+.btn.orange {
+  background-color: #ff6600;
+}
+
+.btn.orange:hover {
+  background-color: #ff8000;
+  transform: scale(1.05);
+}
